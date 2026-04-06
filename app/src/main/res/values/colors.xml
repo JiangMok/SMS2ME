@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="buttonText">#FFFFFF</color>
+
+
+    <color name="cardBackground">#FFFFFF</color>
+
+    <!-- 更新主色为浅紫色系 -->
+    <color name="colorPrimary">#7E57C2</color> <!-- 浅紫色 -->
+    <color name="colorPrimaryDark">#673AB7</color> <!-- 稍深的紫色 -->
+    <color name="colorAccent">#FF80AB</color> <!-- 粉红作为强调色 -->
+
+    <!-- 新增背景色 -->
+    <color name="backgroundLight">#F5F5F5</color> <!-- 浅灰背景 -->
+    <color name="surfaceColor">#FFFFFF</color> <!-- 卡片白 -->
+
+    <!-- 文字颜色调整 -->
+    <color name="textColorPrimary">#212121</color> <!-- 深灰 -->
+<!--    <color name="textColorSecondary">#757575</color> &lt;!&ndash; 中灰 &ndash;&gt;-->
+    <color name="testC">#ffffff</color> <!-- 中灰 -->
+
+    <!-- 状态颜色保持鲜艳 -->
+    <color name="status_online">#4CAF50</color>
+    <color name="status_offline">#FF5252</color>
+
+    <color name="night_primary">#FF5252</color>
+    <color name="night_surface_container">#000000</color>
+    <color name="night_outline">#FF80AB</color>
+
+    <color name="btn_start">#667eea</color>   <!-- 与渐变协调 -->
+    <color name="btn_stop">#f093fb</color>    <!-- 柔和粉色 -->
+    <color name="status_bg">#5a67d8</color>   <!-- 深紫蓝 -->
+    <color name="textColorSecondary">#7f8c8d</color>
+
+    <color name="label_gray">#757575</color>
+    <color name="content_dark">#212121</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+
+</resources>
